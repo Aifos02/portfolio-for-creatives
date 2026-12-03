@@ -105,52 +105,51 @@
   --font-family-heading: "Fraunces", serif;
   --font-family-project-title: "Fraunces", serif;
   /* Core Colours */
-  --color-text-primary: #f9ddac;
-  --color-text-secondary: #f9ddac;
+  --color-text-primary: #ffe7cb;
+  --color-text-secondary: #ffe7cb;
   --color-accent-primary: #ffe7cb;
-  --color-accent-secondary: #f9ddac;
+  --color-accent-secondary: #ffe7cb;
   --color-overlay-primary: rgba(50, 0, 0, 0.7);
-  --color-highlight: #f9ddac;
+  --color-highlight: #ffe7cb;
   /* Backgrounds */
   --color-bg: #320000;
   --color-bg-about: rgb(50, 0, 0, 0.7);
   --color-bg-footer: rgb(50, 0, 0, 0.7);
   --color-bg-holding-page: rgba(72, 0, 0, 0.35);
   /* Headings */
-  --h1-color: #f9ddac;
-  --h2-color: #f9ddac;
-  --h3-color: #f9ddac;
-  --h4-color: #f9ddac;
-  --h5-color: #f9ddac;
-  --h6-color: #f9ddac;
+  --h1-color: #ffe7cb;
+  --h2-color: #ffe7cb;
+  --h3-color: #ffe7cb;
+  --h4-color: #ffe7cb;
+  --h5-color: #ffe7cb;
+  --h6-color: #ffe7cb;
   /* Special Text Colours */
-  --color-text-holding-title: #f9ddac;
+  --color-text-holding-title: #ffe7cb;
   --color-text-project-category: #320000;
-  --color-text-project-category-mobile: #f9ddac;
-  --color-text-project-description: #f9ddac;
-  --color-text-project-sidebar: #ffffff;
-  --color-text-project-title: #f9ddac;
+  --color-text-project-category-mobile: #ffe7cb;
+  --color-text-project-description: #ffe7cb;
+  --color-text-project-sidebar: #ffe7cb;
+  --color-text-project-title: #ffe7cb;
   --color-text-work-grid-title: #320000;
   /* Link States */
-  --color-link: #f9ddac;
+  --color-link: #ffe7cb;
   --color-link-hover: #95241f;
-  --color-link-visited: #f9ddac;
+  --color-link-visited: #ffe7cb;
   /* Navigation */
-  --color-nav-link: #f9ddac;
+  --color-nav-link: #ffe7cb;
   --color-nav-link-hover: #95241f;
-  --color-nav-arrow: #f9ddac;
+  --color-nav-arrow: #ffe7cb;
   --color-nav-arrow-hover: #95241f;
   --color-nav-arrow-stroke: #95241f;
   --color-nav-arrow-stroke-hover: #95241f;
   /* Components */
-  --color-bg-full-width: #f9ddac;
+  --color-bg-full-width: #ffe7cb;
 
   /* Special Elements */
-  --color-text-holding-footer: #f8f8ff;
+  --color-text-holding-footer: #ffe7cb;
   --color-bg-selection: #95241f;
   --color-shadow-stroke: rgba(0, 0, 0, 0.4);
-  /* Assets */
-  --image-noise-texture: url(/assets/temp/noise.svg);
+
   /* Animation Durations */
   --duration-fast: 0.2s; /* Quick interactions (hover states) */
   --duration-normal: 0.3s; /* Standard transitions (button clicks) */
