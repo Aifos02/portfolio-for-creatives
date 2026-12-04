@@ -35,7 +35,7 @@
 /* Fraunces (for headers or special text) */
 @import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap");
 
-@import url("https://fonts.googleapis.com/css2?family=Borel&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
 
 /*
 
@@ -503,6 +503,10 @@ p {
   font-weight: 300;
 }
 
+.specs {
+  font-family: "Lato", sans-serif;
+  font-size: 1rem;
+}
 .last-paragraph {
   margin-bottom: 2rem;
 }
@@ -988,10 +992,11 @@ a.nav-link-primary:hover {
 .footer-global {
   display: grid;
   grid-template-columns: 1fr; /* Single column layout */
-  grid-gap: 3rem; /* Consistent spacing between sections */
+  grid-gap: 1rem; /* Consistent spacing between sections */
   min-height: auto; /* Allows footer to expand based on content, no fixed height */
   background: var(--color-bg-footer); /* Using CSS variable for theming */
-  padding: var(--padding-small); /* Internal spacing */
+  padding: var(--padding-medium); /* Internal spacing */
+  background: rgba(22, 0, 0, 0.7);
 
   /* Note: Using 'fr' units ensures proper scaling across devices */
 }
@@ -1178,7 +1183,7 @@ a.nav-link-primary:hover {
   justify-content: flex-start;
   flex-direction: column;
   background: var(--color-bg-project-description);
-  padding: var(--padding-small);
+  padding: var(--padding-tiny);
   width: 100%;
   margin-bottom: 1rem; /* Space below the description */
 }
@@ -1187,7 +1192,7 @@ a.nav-link-primary:hover {
 .col-2,
 .col-4 {
   width: 100%;
-  padding: var(--padding-small);
+  padding: 0;
 }
 
 /* Project image styling */
@@ -1535,6 +1540,10 @@ to keep your styles reusable and consistent.
     font-size: 5rem;
   }
 
+  /* Container for project description */
+  .project-description-container {
+    padding: var(--padding-small);
+  }
   /* Work Page Grid for Large Devices */
 
   .grid {
@@ -1608,9 +1617,11 @@ to keep your styles reusable and consistent.
   /* Column styles for two-column and four-column layouts (desktop) */
   .col-2 {
     width: 50%;
+    padding: var(--padding-small);
   }
   .col-4 {
     width: 25%;
+    padding: var(--padding-small);
   }
 
   .project-navigation {
@@ -1643,10 +1654,10 @@ to keep your styles reusable and consistent.
 
   .footer-global {
     padding-top: var(--padding-jumbo);
-    padding-right: var(--padding-jumbo);
+    padding-right: var(--padding-medium);
     padding-bottom: 0;
-    padding-left: var(--padding-jumbo);
-    grid-template-columns: 1fr 1fr 1fr; /* Three equal columns */
+    padding-left: var(--padding-medium);
+    grid-template-columns: 1fr 1fr; /* Three equal columns */
   }
 
   /* Column 1: Tagline/Message */
@@ -1655,16 +1666,10 @@ to keep your styles reusable and consistent.
     grid-row: 1 / 2;
   }
 
-  /* Column 2: Awards & Works */
-  .footer-highlights {
-    grid-row: 1 / 2;
-    grid-column: 2 / 3;
-  }
-
   /* Column 3: Contact & Social */
   .footer-contact-social {
+    grid-column: 2/ 3;
     grid-row: 1 / 2;
-    grid-column: 3 / 4;
   }
 
   /* ------------------------------- */
