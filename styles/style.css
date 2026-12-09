@@ -1062,8 +1062,39 @@ a.nav-link-primary:hover {
 }
 
 .about-item {
-  line-height: 1.2; /* Consistent line height for footer items to improve spacing */
+  line-height: 1.2;
   margin-bottom: 0.25rem;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.about-item-grid {
+  margin-bottom: 0.5rem;
+}
+
+.about-secondary {
+  font-family: "Lato", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.about-date {
+  font-family: "Lato", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 400;
+  opacity: 0.7;
+}
+
+.about-entry + .about-entry {
+  margin-top: 20px;
+}
+
+.about-grid-text .about-entry + h2 {
+  margin-top: 40px;
+}
+
+.about-grid-text h2 {
+  font-size: 1.8rem;
 }
 
 /* ------------------------------- */
