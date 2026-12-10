@@ -535,7 +535,6 @@ sup {
   max-width: 40ch; /* Optimal line length for readability (~40 characters) */
   text-wrap: balance; /* Prevents awkward line breaks (like elegant typography) */
   margin-inline: auto; /* Horizontally centers the text in its container */
-
   grid-column: 2/3;
   grid-row: 2/3;
 }
@@ -732,6 +731,10 @@ a.nav-link-primary:hover {
   width: 100%;
   display: flex;
   flex-direction: column;
+}
+
+.hero-headline {
+  padding: 1rem;
 }
 
 .hero-wordmark {
