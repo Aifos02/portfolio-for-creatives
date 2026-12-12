@@ -57,7 +57,7 @@
     <meta property="og:type" content="website" />
   </head>
 
-  <body class="about-page">
+  <body class="about-page" id="top">
     <header class="hero-header">
       <ul class="nav-branding">
         <li class="nav-branding-logo">
@@ -180,52 +180,57 @@
       </li>
     </ul>
 
-    <ul class="footer-global">
-      <li class="footer-tagline">
-        <h2>Let's connect!</h2>
-        <p>
-          <a href="mailto:sofiasaenko@gmail.com" target="_blank">
-            Have a project in mind? Let's work together!</a
-          >
-        </p>
-      </li>
-
-      <li class="footer-contact-social">
-        <h2>Contact &amp; social</h2>
-        <ul class="footer-socials-list">
-          <li class="footer-item footer-social-icon">
-            <a href="mailto:sofiasaenko@gmail.com" aria-label="Email">
-              <i class="fa-solid fa-envelope fa-xl"></i>
-            </a>
-          </li>
-
-          <li class="footer-item footer-contact-social">
-            <a
-              href="https://www.linkedin.com/in/sofia-saienko-981b2a27b/"
-              aria-label="LinkedIn"
+    <footer>
+      <ul class="footer-global">
+        <li class="footer-tagline">
+          <h2>Let's connect!</h2>
+          <p>
+            <a href="mailto:sofiasaenko@gmail.com" target="_blank">
+              Have a project in mind? Let's work together!</a
             >
-              <i class="fa-brands fa-linkedin fa-xl"></i>
-            </a>
-          </li>
+          </p>
+        </li>
 
-          <li class="footer-item footer-social-icon">
-            <a href="https://www.behance.net/sofiasaienko" aria-label="Behance">
-              <i class="fa-brands fa-behance fa-xl"></i>
-            </a>
-          </li>
-        </ul>
-      </li>
+        <li class="footer-contact-social">
+          <h2>Contact &amp; social</h2>
+          <ul class="footer-socials-list">
+            <li class="footer-item footer-social-icon">
+              <a href="mailto:sofiasaenko@gmail.com" aria-label="Email Sofia">
+                <i class="fa-solid fa-envelope fa-xl" aria-hidden="true"></i>
+              </a>
+            </li>
 
-      <li class="footer-full-width">
-        <p><a href="#top">Back to top</a></p>
-        <p class="footer-fineprint">
-          &copy; Sofia Saienko <span id="copyright-years">2025-</span>.
-        </p>
-        <script>
-          document.getElementById("copyright-years").textContent +=
-            new Date().getFullYear();
-        </script>
-      </li>
-    </ul>
+            <li class="footer-item footer-social-icon">
+              <a
+                href="https://www.linkedin.com/in/sofia-saienko-981b2a27b/"
+                aria-label="LinkedIn"
+              >
+                <i class="fa-brands fa-linkedin fa-xl" aria-hidden="true"></i>
+              </a>
+            </li>
+
+            <li class="footer-item footer-social-icon">
+              <a
+                href="https://www.behance.net/sofiasaienko"
+                aria-label="Behance"
+              >
+                <i class="fa-brands fa-behance fa-xl" aria-hidden="true"></i>
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <li class="footer-full-width">
+          <p><a href="#top">Back to top</a></p>
+          <p class="footer-fineprint">
+            &copy; Sofia Saienko <span id="copyright-years">2025-</span>.
+          </p>
+          <script>
+            document.getElementById("copyright-years").textContent +=
+              new Date().getFullYear();
+          </script>
+        </li>
+      </ul>
+    </footer>
   </body>
 </html>
