@@ -15,12 +15,12 @@
     <link
       rel="icon"
       type="image/svg+xml"
-      href="assets/branding-images/favicon.svg"
+      href="/assets/branding-images/favicon.svg"
     />
     <link
       rel="icon"
       type="image/png"
-      href="assets/branding-images/favicon.png"
+      href="/assets/branding-images/favicon.png"
     />
 
     <meta property="og:title" content="Page Not Found (404) | Sofia Saienko" />
@@ -30,10 +30,6 @@
       content="The page you're looking for can't be found. Explore the work of Sofia Saienko, a Vancouver-based interdisciplinary designer."
     />
 
-    <meta
-      property="og:image"
-      content="assets/404/Vintage-Cat-Playing-Banjo.svg"
-    />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css"
@@ -45,18 +41,18 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <link rel="stylesheet" href="./styles/masonry.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="/styles/masonry.css" />
+    <link rel="stylesheet" href="/styles/style.css" />
   </head>
 
-  <body class="error-page">
+  <body class="error-page" id="top">
     <section class="hero">
       <header class="hero-header">
         <ul class="nav-branding">
           <li class="nav-branding-logo">
             <a href="/index.html" aria-label="Sofia Saienko">
               <img
-                src="assets/branding-images/sofia-saienko-logo.svg"
+                src="/assets/branding-images/sofia-saienko-logo.svg"
                 alt="Sofia Saienko graphic design logo"
               />
             </a>
@@ -79,13 +75,15 @@
       </header>
 
       <div class="error-headline-wrapper">
-        <a href="index.html">
+        <a href="/index.html">
           <object
             type="image/svg+xml"
-            data="assets/404/Vintage-Cat-Playing-Banjo.svg"
+            data="/assets/404/Vintage-Cat-Playing-Banjo.svg"
             class="error-page-animation"
-          ></object
-        ></a>
+            aria-label="Animated vintage illustration of Barb the cat playing a banjo"
+          ></object>
+        </a>
+        >
         <div class="error-headline-text-wrapper">
           <h1>oh no, wrong page traveller...</h1>
           <h2>
@@ -94,7 +92,7 @@
           </h2>
           <p>
             Or you can go back to Sofia's
-            <a href="index.html" target="_blank"><u>work</u> </a>
+            <a href="/index.html"><u>work</u></a>
           </p>
         </div>
       </div>
